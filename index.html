@@ -12,18 +12,36 @@
 </head>
 <body>
   <h1>Privacy Policy for AskFiles</h1>
-  <p><em>Last updated: April 23, 2026</em></p>
+  <p><em>Last updated: December 17, 2026</em></p>
 
-  <p>AskFiles is a file manager application for Android.</p>
+  <p>AskFiles is a file manager application for Android. It has no adverts, no account to create and no tracking or analytics. Almost everything AskFiles does happens entirely on your device. This policy explains the few features that send information off your device, what is sent, and why.</p>
 
   <h2>Information We Collect</h2>
-  <p>AskFiles does not collect, store, or transmit any personal data to our servers.</p>
+  <p>AskFiles does not collect personal data for advertising, analytics or profiling, and does not sell or rent any data. The contents of your files are never sent to our servers.</p>
+  <p>When you choose to use the features below, a limited amount of information is sent to our server to provide that feature, used to answer your request, and then discarded. It is not stored, and our server logs record only counts (for example, how many files were offered), never file names, questions or account details.</p>
+
+  <h2>Ask AI</h2>
+  <p>Ask AI is optional. When you ask a question in your own words, or ask AskFiles to move files or send them to Trash, the app sends our server:</p>
+  <ul>
+    <li>your question or instruction, exactly as you typed or said it;</li>
+    <li>a summary of your storage and a list of relevant files: their names, the folders they are in, and their sizes.</li>
+  </ul>
+  <p>File contents are never sent. Our server passes this information to an AI provider (DeepSeek, Groq or Google Gemini) to produce an answer or a proposed plan, and returns it to your phone. Nothing is changed on your device unless you approve the plan, and every change can be undone. The AI providers process this information under their own terms and privacy policies.</p>
+
+  <h2>One-Tap Organise</h2>
+  <p>One-Tap Organise sorts a folder on your device without sending anything. If you choose to sign in with Google to use the online organiser, the app sends our server a Google sign-in token, which we check to confirm the request comes from AskFiles, together with the names, types and sizes of the files in that folder and the names of its subfolders. This is used once to plan the organisation and is not stored.</p>
+
+  <h2>Voice Input</h2>
+  <p>If you speak a question instead of typing it, your phone's own speech recognition service turns it into text. Depending on your device settings, that service (for example, Google's) may process the audio under its own privacy policy. AskFiles does not receive or store any audio.</p>
 
   <h2>File Access</h2>
-  <p>AskFiles requests access to your device storage solely to provide file management functionality. Your files are never uploaded, shared, or transmitted anywhere without your explicit action.</p>
+  <p>AskFiles requests access to your device storage solely to provide file management functionality. Your files are never uploaded, shared, or transmitted anywhere without your explicit action, such as backing up your Vault to your own cloud account, sharing a file, or connecting to your own network server.</p>
 
   <h2>Authentication</h2>
-  <p>If you choose to connect Google Drive or Microsoft OneDrive, authentication is handled directly by Google and Microsoft respectively. We receive a temporary access token stored only on your device. We do not store your name, email address, or any account information on our servers.</p>
+  <p>If you choose to connect Google Drive, Microsoft OneDrive or Dropbox, authentication is handled directly by Google, Microsoft or Dropbox. We receive a temporary access token stored only on your device, and your files go directly between your device and your own cloud account. Passwords for network connections (SMB, SFTP, FTP, WebDAV) are stored only on your device. We do not store your name, email address, or any account information on our servers.</p>
+
+  <h2>Security and Rate Limits</h2>
+  <p>All communication between the app and our server is encrypted (HTTPS). To prevent abuse, our server briefly keeps a count of requests per network address. These counts contain no personal content and are cleared automatically, within a day at most.</p>
 
   <h2>Purchases</h2>
   <p>In-app purchases are handled by RevenueCat and Google Play. We do not store your payment information. RevenueCat's privacy policy can be found at <a href="https://www.revenuecat.com/privacy">https://www.revenuecat.com/privacy</a>.</p>
@@ -32,8 +50,12 @@
   <ul>
     <li>Google Play Services</li>
     <li>RevenueCat (purchase management)</li>
+    <li>Render (hosting for the AskFiles server)</li>
+    <li>DeepSeek, Groq and Google Gemini (AI answers and plans for Ask AI, optional)</li>
+    <li>Google Sign-In (online organiser, optional)</li>
     <li>Microsoft Graph API (OneDrive connectivity, optional)</li>
     <li>Google Drive API (optional)</li>
+    <li>Dropbox API (optional)</li>
   </ul>
 
   <h2>Children's Privacy</h2>
